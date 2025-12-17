@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dunia corndog - Beranda</title>
+
+    <!-- Tailwind CSS + DaisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    class="bg-gradient-to-br from-secondary-50 via-white to-secondary-content-50 scroll-smooth"
+  >
+    <!-- NAVBAR -->
+    <div
+      class="navbar fixed top-0 z-50 bg-secondary backdrop-blur shadow-md px-4 md:px-8"
+    >
+      <div class="flex-1">
+        <a class="text-2xl font-extrabold text-white"
+          >DUNIA CORNDOG</a
+        >
+      </div>
+
+      <!-- MOBILE MENU (HAMBURGER) -->
+      <div class="flex-none md:hidden">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52 font-bold"
+          >
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li>
+              <a
+                href="pesan.html"
+                class="btn btn-outline btn-secondary font-extrabold"
+                >Pesan Sekarang</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DESKTOP MENU -->
+      <div class="flex-none hidden md:flex flex-1 justify-center">
+        <ul class="menu menu-horizontal gap-6 text-lg font-extrabold text-white">
+          <li><a href="index.html" class="hover:text-dark-500">Home</a></li>
+          <li><a href="menu.html" class="hover:text-dark-500">Menu</a></li>
+          <li>
+            <a href="tentang.html" class="hover:text-dark-500">Tentang</a>
+          </li>
+          <li>
+            <a href="kontak.html" class="hover:text-dark-500">Kontak</a>
+          </li>
+          <li>
+            <a
+              href="pesan.html"
+              class="btn btn-outline btn-neutral-content font-extrabold"
+              >Pesan Sekarang</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="py-24 bg-secondary/10 animate-fade">
+      <div class="max-w-4xl mx-auto text-center px-8">
+        <h2 class="text-4xl font-extrabold mb-6">Tentang Kami</h2>
+        <p class="text-gray-600 text-lg">
+          <span class="text-secondary">Dunia Corndog</span> adalah Stand UMKM
+          yang menghadirkan suasana outlet yang lebih modern dan berbeda dari yang lain.
+        </p>
+        <p class="mt-4 text-gray-600 text-lg">
+          <span class="text-secondary">Dunia Corndog</span>,berdiri sejak Mei 2025, adalah brand kuliner yang hadir dengan komitmen kuat untuk menghadirkan pengalaman menikmati corndog yang benar-benar berbeda.
+        Kami percaya bahwa kelezatan tidak hanya datang dari rasa, tetapi juga dari kualitas bahan, kreativitas, dan pengalaman pelanggan yang menyenangkan.
+        Karena itu, setiap corndog yang kami sajikan dibuat dengan standar tinggi—mulai dari pemilihan bahan premium, proses pembuatan yang higienis, hingga penyajian yang menarik.
+        Dengan membawa misi untuk menghadirkan corndog spesial yang tidak bisa Anda temukan di tempat lain, Dunia Corndog terus berinovasi menghadirkan beragam varian rasa dan topping unik yang menggugah selera.
+        Kami ingin setiap pelanggan merasakan petualangan baru dalam menikmati corndog—lezat, renyah, dan penuh kejutan di setiap gigitan.
+        Sejak awal berdiri, kami berkomitmen menghadirkan produk berkualitas, pelayanan ramah, serta pengalaman kuliner yang berkesan. Karena di Dunia Corndog, Anda tidak hanya menyantap makanan—Anda menemukan pengalaman baru yang membuat Anda ingin kembali lagi.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <!-- FOOTER -->
+    <footer class="bg-secondary/30 text-gray-700 mt-20">
+      <div class="max-w-6xl mx-auto px-8 py-12 grid gap-8 md:grid-cols-3">
+        <!-- KONTAK -->
+        <div>
+          <h3 class="text-lg font-extrabold mb-4 text-dark">
+            Kontak Kami
+          </h3>
+          <p><i class="fi fi-rr-marker"></i> Dunia Corndog</p>
+          <p><i class="fi fi-rr-headset"></i> 082314574511</p>
+          <p><i class="fi fi-rr-envelope"></i> DuniaCorndog25@gmail.com</p>
+        </div>
+
+        <!-- SOSIAL MEDIA -->
+        <div>
+          <h3 class="text-lg font-extrabold mb-4 text-dark">
+            Sosial Media
+          </h3>
+          <ul class="space-y-2">
+            <li>
+              <a href="#" class="hover:text-orange-500"
+                ><i class="fi fi-brands-instagram"></i> Instagram</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-orange-500"
+                ><i class="fi fi-brands-facebook"></i> Facebook</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-orange-500"
+                ><i class="fi fi-brands-whatsapp"></i> WhatsApp</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- MAPS -->
+        <div>
+          <iframe
+            class="w-full h-40 rounded-xl"
+            src="https://www.google.com/maps?q=pekalongan&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+      </div>
+
+      <div class="text-center py-4 text-sm">
+        © 2025 Dunia Corndog 
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dunia corndog - Beranda</title>
+
+    <!-- Tailwind CSS + DaisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    class="bg-gradient-to-br from-secondary-50 via-white to-secondary-content-50 scroll-smooth"
+  >
+    <!-- NAVBAR -->
+    <div
+      class="navbar fixed top-0 z-50 bg-secondary backdrop-blur shadow-md px-4 md:px-8"
+    >
+      <div class="flex-1">
+        <a class="text-2xl font-extrabold text-white"
+          >DUNIA CORNDOG</a
+        >
+      </div>
+
+      <!-- MOBILE MENU (HAMBURGER) -->
+      <div class="flex-none md:hidden">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52 font-bold"
+          >
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li>
+              <a
+                href="pesan.html"
+                class="btn btn-outline btn-secondary font-extrabold"
+                >Pesan Sekarang</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DESKTOP MENU -->
+      <div class="flex-none hidden md:flex flex-1 justify-center">
+        <ul class="menu menu-horizontal gap-6 text-lg font-extrabold text-white">
+          <li><a href="index.html" class="hover:text-dark-500">Home</a></li>
+          <li><a href="menu.html" class="hover:text-dark-500">Menu</a></li>
+          <li>
+            <a href="tentang.html" class="hover:text-dark-500">Tentang</a>
+          </li>
+          <li>
+            <a href="kontak.html" class="hover:text-dark-500">Kontak</a>
+          </li>
+          <li>
+            <a
+              href="pesan.html"
+              class="btn btn-outline btn-neutral-content font-extrabold"
+              >Pesan Sekarang</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- MENU -->
+    <section id="menu" class="py-24 bg-secondary/10 animate-fade">
+      <h2 class="text-center text-4xl font-extrabold mb-12">
+        Menu Best Seller!!!
+      </h2>
+      <div
+        class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8 px-8 animate-float"
+      >
+        <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/sweet.jpg" alt="Coklat" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Sweet Corndog</h3>
+            <p>Rasa Coklat premium.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/sweet.jpg" alt="Grentea" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Sweet Corndog</h3>
+            <p>Rasa Grentea premium.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/sweet.jpg" alt="Tiramisu" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Sweet Corndog</h3>
+            <p>Rasa Tiramisu premium.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/sweet.jpg" alt="Strobery" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Sweet Corndog</h3>
+            <p>Rasa Strobery premium.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/spicy.jpg" alt="Pedes Nikmat" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Pedas mayonese</h3>
+            <p>Rasa Saus Pedas cabe premium.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+
+         <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/spicy.jpg" alt="Pedas mendung" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Tomat mayonese</h3>
+            <p>Rasa Saus Tomat premium.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+
+         <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/spicy.jpg" alt="Pedes Gila" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Extra Pedas mayonese</h3>
+            <p>Rasa Pedas cabe Gila.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+
+         <div class="card bg-white shadow-xl hover:-translate-y-2 transition">
+          <figure>
+            <img src="images/spicy.jpg" alt="Keju creamy" />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Keju creamy</h3>
+            <p>Rasa Saus Keju creamy premium.</p>
+            <div class="card-actions justify-between items-center">
+              <span class="font-bold text-orange-500">Rp 7.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <!-- FOOTER -->
+    <!-- FOOTER -->
+    <footer class="bg-secondary/30 text-gray-700 mt-20">
+      <div class="max-w-6xl mx-auto px-8 py-12 grid gap-8 md:grid-cols-3">
+        <!-- KONTAK -->
+        <div>
+          <h3 class="text-lg font-extrabold mb-4 text-dark">
+            Kontak Kami
+          </h3>
+          <p><i class="fi fi-rr-marker"></i> Dunia Corndog</p>
+          <p><i class="fi fi-rr-headset"></i> 082314574511</p>
+          <p><i class="fi fi-rr-envelope"></i> DuniaCorndog25@gmail.com</p>
+        </div>
+
+        <!-- SOSIAL MEDIA -->
+        <div>
+          <h3 class="text-lg font-extrabold mb-4 text-dark">
+            Sosial Media
+          </h3>
+          <ul class="space-y-2">
+            <li>
+              <a href="#" class="hover:text-orange-500"
+                ><i class="fi fi-brands-instagram"></i> Instagram</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-orange-500"
+                ><i class="fi fi-brands-facebook"></i> Facebook</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-orange-500"
+                ><i class="fi fi-brands-whatsapp"></i> WhatsApp</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- MAPS -->
+        <div>
+          <iframe
+            class="w-full h-40 rounded-xl"
+            src="https://www.google.com/maps?q=pekalongan&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+      </div>
+
+      <div class="text-center py-4 text-sm">
+        © 2025 Dunia Corndog 
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
